@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "High Text Machine Language",
+      "Hyper Transfer Markup Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": "Hyper Text Markup Language"
+  },
+  {
+    "id": 2,
+    "question": "Which CSS property changes text color?",
+    "options": [
+      "background-color",
+      "font-color",
+      "text-color",
+      "color"
+    ],
+    "answer": "color"
+  },
+  {
+    "id": 3,
+    "question": "Which symbol is used for comments in JavaScript?",
+    "options": [
+      "//",
+      "<!-- -->",
+      "#",
+      "**"
+    ],
+    "answer": "//"
+  },
+  {
+    "id": 4,
+    "question": "Which method is used to add an item to the end of an array?",
+    "options": [
+      "push()",
+      "pop()",
+      "shift()",
+      "unshift()"
+    ],
+    "answer": "push()"
+  },
+  {
+    "id": 5,
+    "question": "Which company developed React?",
+    "options": [
+      "Google",
+      "Microsoft",
+      "Meta",
+      "Amazon"
+    ],
+    "answer": "Meta"
+  },
+  {
+    "id": 6,
+    "question": "Which keyword declares a block-scoped variable?",
+    "options": [
+      "var",
+      "let",
+      "const",
+      "Both let and const"
+    ],
+    "answer": "Both let and const"
+  },
+  {
+    "id": 7,
+    "question": "Which function converts JSON to JavaScript object?",
+    "options": [
+      "JSON.stringify()",
+      "JSON.parse()",
+      "JSON.convert()",
+      "JSON.object()"
+    ],
+    "answer": "JSON.parse()"
+  },
+  {
+    "id": 8,
+    "question": "Which hook is used for state in React?",
+    "options": [
+      "useEffect",
+      "useState",
+      "useContext",
+      "useRef"
+    ],
+    "answer": "useState"
+  },
+  {
+    "id": 9,
+    "question": "What does DOM stand for?",
+    "options": [
+      "Document Object Model",
+      "Data Object Management",
+      "Document Order Method",
+      "Display Object Model"
+    ],
+    "answer": "Document Object Model"
+  },
+  {
+    "id": 10,
+    "question": "Which method fetches data from APIs in JavaScript?",
+    "options": [
+      "request()",
+      "getData()",
+      "fetch()",
+      "axios()"
+    ],
+    "answer": "fetch()"
+  }
+]
